@@ -4,4 +4,4 @@
 
 [Журнал инцидентов](incidents.md)
 
-[Контрольная ссылка](missing-page.md)
+[Главная](index.md)
